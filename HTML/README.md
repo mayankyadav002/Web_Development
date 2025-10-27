@@ -1,1 +1,0 @@
-#This is a complete web development course.
